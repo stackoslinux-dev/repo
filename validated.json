@@ -16,18 +16,18 @@
   "reused_validated_archive": true,
   "signing_fingerprint": "488A5AF104A521116722A74CF6820043D52F5680",
   "channel": "c3-testing",
-  "signed_utc": "2026-12-03T19:42:28.022417+00:00",
-  "valid_until_utc": "2026-12-10T19:42:28.022417+00:00",
-  "run_url": "https://github.com/stackoslinux-dev/repo/actions/runs/47187858254",
+  "signed_utc": "2026-12-05T01:55:47.014567+00:00",
+  "valid_until_utc": "2026-12-12T01:55:47.014567+00:00",
+  "run_url": "https://github.com/stackoslinux-dev/repo/actions/runs/47464372425",
   "validation_status": "PASS_REAL_STACKOS_UPDATER_DETECTED_AND_INSTALLED",
-  "validated_utc": "2026-12-03T19:43:47.683758+00:00",
+  "validated_utc": "2026-12-05T01:57:03.535696+00:00",
   "client": {
     "phase": "installing",
-    "started": 50.702569997,
+    "started": 53.517814615,
     "offered_updates": [
       "stackos-bugreport"
     ],
-    "offered_at": 52.704181081,
+    "offered_at": 55.519214991,
     "status": "PASS_REAL_STACKOS_UPDATER_DETECTED_AND_INSTALLED",
     "installed_version": "1.1.1+stackos1+c3.2+test1",
     "remaining_updates": []
