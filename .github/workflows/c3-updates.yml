@@ -241,6 +241,8 @@ jobs:
           sparse-checkout: ci/c3-native
       - name: Authenticate source and security-patch indexes; compare native component version
         id: detect
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 ci/c3-native/compat/native_component.py detect
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
