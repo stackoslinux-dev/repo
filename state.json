@@ -16,7 +16,7 @@
   "reused_validated_archive": true,
   "signing_fingerprint": "488A5AF104A521116722A74CF6820043D52F5680",
   "channel": "c3-testing",
-  "signed_utc": "2026-12-25T06:29:53.090113+00:00",
-  "valid_until_utc": "2027-01-01T06:29:53.090113+00:00",
-  "run_url": "https://github.com/stackoslinux-dev/repo/actions/runs/51739819356"
+  "signed_utc": "2026-12-26T07:29:13.104104+00:00",
+  "valid_until_utc": "2027-01-02T07:29:13.104104+00:00",
+  "run_url": "https://github.com/stackoslinux-dev/repo/actions/runs/51915621893"
 }
